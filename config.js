@@ -10,7 +10,7 @@ global.AIRich = AIRich;
 
 global.pairingNumber = 212718891104;
 global.owner = [
-  ['212717457920', 'noureddine Ouafy', true],
+  ['21271745792', 'noureddine Ouafy', true],
   ['', 'Owner 2', true],
 ];
 
